@@ -1,0 +1,73 @@
+{
+  "users": [
+    {
+      "id": "3591",
+      "name": "Suhani Jain",
+      "email": "suhaanijain.11@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "d0ce",
+      "name": "Suhani Jain",
+      "email": "suhaanijain.11@gmail.com",
+      "password": "12345678"
+    },
+    {
+      "id": "7fc4",
+      "name": "Suhani Jain",
+      "email": "suhaanijain.11@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "682d",
+      "name": "Suhani Jain",
+      "email": "suhaanijain.11@gmail.com",
+      "password": "12345678"
+    }
+  ],
+  "movies": [
+    {
+      "id": "1",
+      "name": "Inception",
+      "genre": "Sci-Fi",
+      "rating": 9,
+      "image": "https://m.media-amazon.com/images/M/MV5BZjhkNjM0ZTMtNGM5MC00ZTQ3LTk3YmYtZTkzYzdiNWE0ZTA2XkEyXkFqcGc@._V1_.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Interstellar",
+      "genre": "Sci-Fi",
+      "rating": 8.6,
+      "image": "https://image.tmdb.org/t/p/original/rAiYTfKGqDCRIIqo664sY9XZIvQ.jpg"
+    },
+    {
+      "id": "3",
+      "name": "The Dark Knight",
+      "genre": "Action",
+      "rating": "8",
+      "image": "https://image.tmdb.org/t/p/original/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Avengers Endgame",
+      "genre": "Action",
+      "rating": 8.4,
+      "image": "https://image.tmdb.org/t/p/original/or06FN3Dka5tukK1e9sl16pB3iy.jpg"
+    },
+    {
+      "id": "f063",
+      "name": "My Oxford Year",
+      "genre": "Romantic/Comedy",
+      "rating": "7",
+      "image": "https://m.media-amazon.com/images/M/MV5BMWU0YTc0OWYtOWJjNy00ZDYzLWFlMTItMGZkNzM4YjQ5OWQzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+      "id": "660f",
+      "name": "The Map That Leads to You",
+      "genre": "Romantic/Drama",
+      "rating": "6",
+      "image": "https://m.media-amazon.com/images/M/MV5BYmViMTI1OTktOGRkZS00YjdmLWFhNGMtMWMwNTRmZWY3MmI4XkEyXkFqcGc@._V1_.jpg",
+      "userId": "d0ce"
+    }
+  ]
+}
